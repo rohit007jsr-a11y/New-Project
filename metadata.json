@@ -1,0 +1,6 @@
+{
+  "name": "PartnerHub Bangladesh",
+  "description": "বাংলাদেশের ব্যবসার জন্য সহজ, সাশ্রয়ী ও পেশাদার ওয়েবসাইট প্ল্যাটফর্ম। Managed website marketplace, packages, project tracking, and local BDT payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
